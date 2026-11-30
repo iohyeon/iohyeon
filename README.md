@@ -56,11 +56,11 @@
 ## 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [변경되는 주문에 증분 Materialized View를 걸면 합계가 왜 두 번 잡힐까: ClickHouse에서 다섯 방식 비교](https://develop-tracking.tistory.com/entry/%EB%B3%80%EA%B2%BD%EB%90%98%EB%8A%94-%EC%A3%BC%EB%AC%B8%EC%97%90-%EC%A6%9D%EB%B6%84-Materialized-View%EB%A5%BC-%EA%B1%B8%EB%A9%B4-%ED%95%A9%EA%B3%84%EA%B0%80-%EC%99%9C-%EB%91%90-%EB%B2%88-%EC%9E%A1%ED%9E%90%EA%B9%8C-ClickHouse%EC%97%90%EC%84%9C-%EB%8B%A4%EC%84%AF-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90)
+- [ClickHouse 서울 밋업 후기](https://develop-tracking.tistory.com/entry/ClickHouse-%EC%84%9C%EC%9A%B8-%EB%B0%8B%EC%97%85-%ED%9B%84%EA%B8%B0-ClickHouse%EB%A5%BC-%EA%B3%A0%EB%A5%BC-%EB%95%8C-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9D%B4-%EB%8D%94-%EC%A4%91%EC%9A%94%ED%95%98%EB%8B%A4%EA%B3%A0-%EB%B4%A4%EC%8A%B5%EB%8B%88%EB%8B%A4)
 - [AWS Community Day 2026 후기: AI가 만든 코드를 사람 대신 검증하는 구조](https://develop-tracking.tistory.com/entry/AWS-Community-Day-2026-%ED%9B%84%EA%B8%B0-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C-%EB%B6%84%EC%84%9D%EC%9D%80-%EB%A7%A1%EA%B8%B0%EA%B3%A0-%EC%8B%A4%ED%96%89%EC%9D%80-%EA%B2%BD%EB%A1%9C%EB%A5%BC-%EC%A0%95%ED%95%B4-%EB%91%A1%EB%8B%88%EB%8B%A4)
 - [올리브영 테크 컨퍼런스 define:OMNI 후기: 한 화면 뒤의 재고, 가격, 주문](https://develop-tracking.tistory.com/entry/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%ED%85%8C%ED%81%AC-%EC%BB%A8%ED%8D%BC%EB%9F%B0%EC%8A%A4-defineOMNI-%ED%9B%84%EA%B8%B0-%ED%95%9C-%ED%99%94%EB%A9%B4-%EB%92%A4%EC%9D%98-%EC%9E%AC%EA%B3%A0-%EA%B0%80%EA%B2%A9-%EC%A3%BC%EB%AC%B8)
 - [장바구니를 하나로 합쳐도 재고는 배송 방식마다 따로 확인합니다](https://develop-tracking.tistory.com/entry/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%A5%BC-%ED%95%98%EB%82%98%EB%A1%9C-%ED%95%A9%EC%B3%90%EB%8F%84-%EC%9E%AC%EA%B3%A0%EB%8A%94-%EB%B0%B0%EC%86%A1-%EB%B0%A9%EC%8B%9D%EB%A7%88%EB%8B%A4-%EB%94%B0%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [카탈로그 통합에서 읽기 경로 전환과 쓰기 경로 전환은 따로 검증해야 합니다](https://develop-tracking.tistory.com/entry/%EC%B9%B4%ED%83%88%EB%A1%9C%EA%B7%B8-%ED%86%B5%ED%95%A9%EC%97%90%EC%84%9C-%EC%9D%BD%EA%B8%B0-%EA%B2%BD%EB%A1%9C-%EC%A0%84%ED%99%98%EA%B3%BC-%EC%93%B0%EA%B8%B0-%EA%B2%BD%EB%A1%9C-%EC%A0%84%ED%99%98%EC%9D%80-%EB%94%B0%EB%A1%9C-%EA%B2%80%EC%A6%9D%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [올리브영 미국몰 세션 후기, 실패한 주문 취소는 되돌리지 않고 끝까지 진행합니다](https://develop-tracking.tistory.com/entry/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%EB%AF%B8%EA%B5%AD%EB%AA%B0-%EC%84%B8%EC%85%98-%ED%9B%84%EA%B8%B0-%EC%8B%A4%ED%8C%A8%ED%95%9C-%EC%A3%BC%EB%AC%B8-%EC%B7%A8%EC%86%8C%EB%8A%94-%EB%90%98%EB%8F%8C%EB%A6%AC%EC%A7%80-%EC%95%8A%EA%B3%A0-%EB%81%9D%EA%B9%8C%EC%A7%80-%EC%A7%84%ED%96%89%ED%95%A9%EB%8B%88%EB%8B%A4)
 <!-- BLOG-POST-LIST:END -->
 
 [전체 글 보기](https://develop-tracking.tistory.com/)
